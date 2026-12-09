@@ -1,0 +1,19 @@
+services:
+  nextech:
+    container_name: bses-nextech-demo-04
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3104:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_DEMO_MODE=true
+      - NEXT_PUBLIC_BSES_CONTACT_EMAIL=Bses47113@gmail.com
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/fr"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@layer base {
+  html {
+    background-color: var(--nt-bg);
+    color: var(--nt-text);
+    font-family: var(--nt-font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Solid brand-blue surfaces use an accessible contrast pair with white text. */
+  .bg-\[\#397BFF\] {
+    background-color: #245FD1 !important;
+  }
+
+  body {
+    background-color: var(--nt-bg);
+    color: var(--nt-text);
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--nt-cyan);
+    outline-offset: 2px;
+  }
+}
+
+/* Precision Visual Accents */
+.bg-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(57, 123, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 123, 255, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(166, 177, 195, 0.16) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.bg-hero-glow {
+  background:
+    radial-gradient(60% 55% at 75% 25%, rgba(57, 123, 255, 0.18) 0%, transparent 70%),
+    radial-gradient(45% 45% at 25% 75%, rgba(157, 135, 255, 0.14) 0%, transparent 70%);
+}
+
+.text-gradient-tech {
+  background: linear-gradient(135deg, #f5f7fb 0%, #65d9f5 52%, #9d87ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.border-gradient-tech {
+  position: relative;
+}
+
+.font-mono-tech {
+  font-family: var(--nt-font-mono);
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

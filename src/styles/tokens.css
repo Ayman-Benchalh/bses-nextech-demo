@@ -1,0 +1,40 @@
+:root {
+  /* Core NEXTECH Dark Mode Palette */
+  --nt-bg: #0b0f19;
+  --nt-surface: #121826;
+  --nt-surface-elevated: #1b2434;
+  --nt-blue: #397bff;
+  --nt-violet: #9d87ff;
+  --nt-cyan: #65d9f5;
+  --nt-text: #f5f7fb;
+  --nt-muted: #a6b1c3;
+  --nt-border: #2a3447;
+  --nt-success: #32c48d;
+  --nt-warning: #f0b95b;
+  --nt-error: #f16c7c;
+
+  /* Typography */
+  --nt-font-sans: var(--font-plus-jakarta), var(--font-ibm-plex-arabic), system-ui, -apple-system, sans-serif;
+  --nt-font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Radius */
+  --nt-radius-sm: 0.5rem;
+  --nt-radius-md: 0.75rem;
+  --nt-radius-lg: 1rem;
+  --nt-radius-xl: 1.5rem;
+  --nt-radius-pill: 9999px;
+
+  /* Elevation & Shadows */
+  --nt-shadow-card: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
+  --nt-shadow-elevated: 0 20px 50px -15px rgba(5, 8, 16, 0.75);
+  --nt-shadow-glow-blue: 0 0 32px -6px rgba(57, 123, 255, 0.35);
+  --nt-shadow-glow-violet: 0 0 32px -6px rgba(157, 135, 255, 0.3);
+
+  /* Focus Ring */
+  --nt-focus-ring: 0 0 0 2px #0b0f19, 0 0 0 4px #65d9f5;
+
+  /* Motion */
+  --nt-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --nt-duration-fast: 150ms;
+  --nt-duration-base: 240ms;
+}
