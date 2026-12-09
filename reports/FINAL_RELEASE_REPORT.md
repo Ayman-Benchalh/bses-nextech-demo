@@ -8,4 +8,4 @@
 - Docker: PASS (healthy on port 3104)
 - Catalog/image/i18n audits: PASS
 - Security: production dependency audit found 0 vulnerabilities
-- GitHub publication: pending final commit and push.
+- GitHub publication: pushed and remote main verified.
